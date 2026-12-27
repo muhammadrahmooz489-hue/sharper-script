@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 24px; }
+button { margin: 4px; padding: 7px 14px; cursor: pointer; }
+input { margin: 4px; padding: 7px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .grid section { border: 1px solid #ddd; border-radius: 8px; padding: 0 16px 12px; }
